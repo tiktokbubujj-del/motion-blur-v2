@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "nograin",
+  "version": "1.1.0",
+  "name": "NoGrain",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.nograin.NoGrain"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
